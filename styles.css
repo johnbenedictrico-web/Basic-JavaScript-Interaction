@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0f3d2e, #14532d); /* dark green */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.container {
+    background: #0a0a0a; /* black card */
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: left;
+    border: 1px solid #22c55e88;
+    box-shadow: 0 0 10px #22c55e33;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+h3 {
+    color: #22c55e;
+    font-size: 16px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #14532d;
+}
+
+label {
+    color: #22c55e;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #1f1f1f;
+    border: 1px solid #22c55e44;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    color: white;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #16a34a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#outputBox {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #111;
+    border: 1px solid #14532d;
+    color: white;
+}
